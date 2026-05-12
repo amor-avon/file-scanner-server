@@ -1,0 +1,11 @@
+# Сборка
+build/
+*.o
+*.out
+
+# macOS
+.DS_Store
+
+# Временные файлы
+/tmp/request_fifo
+/tmp/response_fifo
